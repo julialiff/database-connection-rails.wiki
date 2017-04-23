@@ -1,5 +1,7 @@
 This tutorial is for academical purposes only, you should **NEVER** use your production database on your development and test environments.
 
+# How to Make an External Database Connection to Local Ruby on Rails app:
+
 ## Step 1
 Create a database server. I made it on [Amazon Web Services](aws.amazon.com), which has some free options of hosting. For this project, I connected the database on Amazon with the MySQL Workbench on my computer and ran the SQL code to create the tables.
 
