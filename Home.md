@@ -1,4 +1,4 @@
-# How to Make an External Database Connection to Local Ruby on Rails app:
+# How to Connect an External Database Connection to your Local Ruby on Rails Application:
 
 This tutorial is for academical purposes only, you should **NEVER** use your production database on your development and test environments.
 
