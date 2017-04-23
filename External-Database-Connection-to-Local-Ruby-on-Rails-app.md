@@ -39,7 +39,7 @@ As long as we're going to use our database in production on local (development e
 Run `$ rails s` on terminal and open `localhost:3000` on your browser. If everything's working, you should see the "Yay! You're on Rails!" default home page. If you go to the terminal, run `$ rails c` to open your rails console and then run `ActiveRecord::Base.connection.tables`, it must return the list of tables on your cloud database.
 
 ## Step 6
-Run a model and a controller migrations for each table on tour database, so you can make insertions, updates, selects and deletes. For the administrator table, for example, we can run `$ rails generate migration Admin name:string email:string password:string` and then `$ rake db:migrate` and `$ rails generate controller Admin`.
+Run a model and a controller migrations for each table on your database, so you can make insertions, updates, selects and deletes. For the administrator table, for example, we can run `$ rails generate migration Admin name:string email:string password:string` and then `$ rake db:migrate` and `$ rails generate controller Admin`.
 It will create the model for Admin, its controller, view and other dependencies.
 
 ## Step 7
@@ -47,9 +47,9 @@ On your `model/admin.rb` file, make it look like this:
 
     class Admin < ActiveRecord::Base
       @connection = ActiveRecord::Base.establish_connection
-      self.table_name = 'Adminr'
-      sql = "INSERT INTO Admin(idAdministrador, nome, email, senha)
-                               VALUES (1, 'Fulano', 'fulano@rails.com', 'secretpassword');"
+      self.table_name = 'Admin'
+      sql = "INSERT INTO Admin(idAdmin, name, email, password)
+                               VALUES (1, 'Jane Doe', 'janedoe@rails.com', 'secretpassword');"
       @result = @connection.connection.execute(sql)
     end
 
@@ -58,7 +58,7 @@ If you want to insert something on your database, or like this:
     class Admin < ActiveRecord::Base
       @connection = ActiveRecord::Base.establish_connection
       self.table_name = 'Admin'
-      sql = "SELECT * from Administrador"
+      sql = "SELECT * from Admin"
       @result = @connection.connection.execute(sql)
       @result.each(:as => :hash) do |row|
         puts row["email"]
