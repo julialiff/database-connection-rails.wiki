@@ -4,10 +4,10 @@ This tutorial is for academical purposes only, you should **NEVER** use your pro
 Create a database server. I made it on [Amazon Web Services](aws.amazon.com), which has some free options of hosting. For this project, I connected the database on Amazon with the MySQL Workbench on my computer and ran the SQL code to create the tables.
 
 ## Step 2
-Now that you have your database with all the tables and columns you need, if you already have Ruby and Rails on your computer, just run `$ rails new your_application_name`. This command creates a new rails application with all the dependencies you need. If you don't have it, just follow this [setup for Ubuntu](https://github.com/rubendebest/ruby-on-rails-setup)
+Now that you have your database with all the tables and columns you need, if you already have Ruby and Rails on your computer, just run `$ rails new your_application_name`. This command creates a new rails application with all the dependencies you need. If you don't have it, just follow this [setup for Ubuntu](https://github.com/rubendebest/ruby-on-rails-setup).
 
 ## Step 3
-Go to your `Gemfile`. Delete the line `gem 'sqlite3'` and add the `gem 'mysql2'` instead. Run `bundle install`.
+Go to your `Gemfile`. Delete the line `gem 'sqlite3'` and add the `gem 'mysql2'` instead. Run `$ bundle install`.
 
 ## Step 4
 Go to your `database.yml` file.
