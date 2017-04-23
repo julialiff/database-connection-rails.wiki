@@ -11,7 +11,7 @@ Go to your `Gemfile`. Delete the line `gem 'sqlite3'` and add the `gem 'mysql2'`
 
 ## Step 4
 Go to your `database.yml` file.
-As long as we're going to use our database in production on local (development environment), your file can look like this:
+As long as we're going to use our database in production on local (development environment), make your file look like this:
 
     default: &default
       adapter: mysql2
@@ -36,7 +36,7 @@ As long as we're going to use our database in production on local (development e
 ** *It's not recommended to use the production database on your development and test environments, we're doing this for this tutorial purposes only* **
 
 ## Step 5
-Run `$ rails s` on terminal and open `localhost:3000` on your browser. If everything's working, you should see the "Yay! You're on Rails!" default home page. If you go to the terminal, run `$ rails c` to open your rails console and then run `ActiveRecord::Base.connection.tables`, is must return the list of tables on your cloud database.
+Run `$ rails s` on terminal and open `localhost:3000` on your browser. If everything's working, you should see the "Yay! You're on Rails!" default home page. If you go to the terminal, run `$ rails c` to open your rails console and then run `ActiveRecord::Base.connection.tables`, it must return the list of tables on your cloud database.
 
 ## Step 6
 Run a model and a controller migrations for each table on tour database, so you can make insertions, updates, selects and deletes. For the administrator table, for example, we can run `$ rails generate migration Admin name:string email:string password:string` and then `$ rake db:migrate` and `$ rails generate controller Admin`.
